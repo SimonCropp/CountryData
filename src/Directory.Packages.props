@@ -4,7 +4,7 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Argon" Version="0.38.2" />
+    <PackageVersion Include="Argon" Version="0.40.0" />
     <PackageVersion Include="Bogus" Version="35.6.5" />
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="31.0.0" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
